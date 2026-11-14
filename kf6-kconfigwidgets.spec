@@ -39,6 +39,8 @@ BuildRequires: cmake(KF6GuiAddons)
 BuildRequires: cmake(KF6WidgetsAddons)
 BuildRequires: cmake(KF6ColorScheme)
 BuildRequires: cmake(KF6Codecs)
+BuildRequires: cmake(KF6Config)
+BuildRequires: cmake(KF6I18n)
 # Just to make sure we don't pull the KF5 version
 BuildRequires: plasma6-xdg-desktop-portal-kde
 Requires: %{libname} = %{EVRD}
